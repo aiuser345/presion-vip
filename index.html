@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Don Ramón</title>
+<style>html,body{margin:0;height:100%;background:#f4efe4;font:16px system-ui,sans-serif;color:#7b8173}main{height:100%;display:grid;place-items:center}</style>
+<script>
+  // presion.vip → гео-роутер темы pressure; метка s из ссылки сохраняется, иначе s=presion.vip
+  var q = new URLSearchParams(location.search);
+  if (!q.get('s')) q.set('s', 'presion.vip');
+  q.set('f', 'pressure');
+  location.replace('go/?' + q.toString());
+</script></head>
+<body><main><p>Un momento…</p></main></body></html>
